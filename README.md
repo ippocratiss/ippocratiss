@@ -1,6 +1,6 @@
 ## Ippocratis Saltas, PhD
 
-Researcher in physics, machine learning, and data science. Theory modelling, end-to-end building of ML systems, and high-performance computing pipelines for simulations, data analysis and Bayesian parameter inference.
+PhD in physics, machine learning, and data science. Modelling, ML building, and high-performance computing for simulations, analysis and propabilistic parameter inference.
 
 ---
 
