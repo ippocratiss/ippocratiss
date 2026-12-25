@@ -7,6 +7,8 @@ PhD in physics, machine learning, and data science. Modelling, ML building, and 
 ### Example projects
 
 - **GraviBERT_Flow — Foundational model capabilities for gravitational-wave science**
+
+  
   A self-supervised pretrained transformer backbone for gravitational-wave strain — one encoder, many downstream heads. Supports Bayesian parameter inference via normalising flows, detection and glitch classification from frozen linear probes, waveform denoising, and cross-detector/cross-waveform transfer without re-pretraining. Full pretraining, fine-tuning, evaluation, and real-event inference pipeline included.
   
 - **GraviBERT — Pre-trained transformer model for gravitational-wave time series**
