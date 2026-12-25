@@ -26,9 +26,9 @@ PhD in physics, machine learning, and data science. Modelling, ML building, and 
 
 - **Conditional diffusion-based denoiser for gravitational-wave signals**
 
-Conditional diffusion model for time-series denoising, applied to gravitational-wave signals. Measurement-seeded DDIM inference with per-sample uncertainty, robust to non-Gaussian artefacts, and transferable across noise distributions without retraining. Pretrained checkpoint and end-to-end notebook included.
+  Conditional diffusion model for time-series denoising, applied to gravitational-wave signals. Measurement-seeded DDIM inference with per-sample uncertainty, robust to non-Gaussian artefacts, and transferable across noise distributions without retraining. Pretrained checkpoint and end-to-end notebook included.
 
-https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction
+  https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction
 
 - **Deep learning classifier for chaotic anomaly detection**
 
