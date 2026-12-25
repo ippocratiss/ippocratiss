@@ -30,6 +30,8 @@ PhD in physics, machine learning, and data science. Modelling, ML building, and 
 
   https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction
 
+  Zenodo link: https://zenodo.org/records/24898624
+
 - **Deep learning classifier for chaotic anomaly detection**
 
   Anomaly detection model for non-linear chaotic orbits chaotic in 2D phase spaces using deep convolutional networks. 95% precision.
