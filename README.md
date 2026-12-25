@@ -13,7 +13,7 @@ PhD in physics, machine learning, and data science. Modelling, ML building, and 
   https://github.com/GraviBERT/GraviBERT
   
   Paper: https://arxiv.org/abs/2512.21390
-
+ 
 - **EMRI_MC — GPU-accelerated Bayesian inference for the LISA satellite**
 
   CUDA-accelerated open-source pipeline for simulation and Bayesian parameter estimation of gravitational-wave signals detectable by ESA's LISA mission. 70% runtime reduction on large-scale datasets.
@@ -23,6 +23,12 @@ PhD in physics, machine learning, and data science. Modelling, ML building, and 
   Zenodo link: https://zenodo.org/records/14039556
 
   Paper: https://arxiv.org/abs/2311.17174
+
+- **Conditional diffusion-based denoiser for gravitational-wave signals**
+
+Conditional diffusion model for time-series denoising, applied to gravitational-wave signals. Measurement-seeded DDIM inference with per-sample uncertainty, robust to non-Gaussian artefacts, and transferable across noise distributions without retraining. Pretrained checkpoint and end-to-end notebook included.
+
+https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction
 
 - **Deep learning classifier for chaotic anomaly detection**
 
