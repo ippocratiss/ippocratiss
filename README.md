@@ -6,76 +6,86 @@ Physics PhD, modelling, machine learning, data science, AI for science, and high
 
 ### Example projects
 
-- **GraviBERT_Flow — Foundational model capabilities for gravitational-wave science**
-
-  
-  A self-supervised pretrained transformer backbone for gravitational-wave strain — one encoder, many downstream heads. Supports Bayesian parameter inference via normalising flows, detection and glitch classification from frozen linear probes, waveform denoising, and cross-detector/cross-waveform transfer without re-pretraining. Full pretraining, fine-tuning, evaluation, and real-event inference pipeline included.
-  
-- **GraviBERT — Pre-trained transformer model for gravitational-wave time series**
-
-  The first pre-trained transformer (BERT-style) that learns universal waveform patterns and adapts to new detectors and modelling assumptions through zero-shot or fine-tuning. Up to 15× faster training and 40% accuracy improvement over previous pipelines.
-
-  https://github.com/GraviBERT/GraviBERT
-  
-  Paper: https://arxiv.org/abs/2512.21390
+### Machine learning: foundation models, time series, uncertainty
  
-- **EMRI_MC — GPU-accelerated Bayesian inference for the LISA satellite**
-
-  CUDA-accelerated open-source pipeline for simulation and Bayesian parameter estimation of gravitational-wave signals detectable by ESA's LISA mission. 70% runtime reduction on large-scale datasets.
-
-  [EMRI_MC](https://github.com/ippocratiss/EMRI_MC)
-
-  Zenodo link: https://zenodo.org/records/14039556
-
-  Paper: https://arxiv.org/abs/2311.17174
-
-- **Conditional diffusion-based denoiser for gravitational-wave signals**
-
-  Conditional diffusion model for time-series denoising, applied to gravitational-wave signals. Measurement-seeded DDIM inference with per-sample uncertainty, robust to non-Gaussian artefacts, and transferable across noise distributions without retraining. Pretrained checkpoint and end-to-end notebook included.
-
-  https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction
-
-  Zenodo link: https://zenodo.org/records/24898624
-
-- **Deep learning classifier for chaotic anomaly detection**
-
-  Anomaly detection model for non-linear chaotic orbits chaotic in 2D phase spaces using deep convolutional networks. 95% precision.
-
-  https://github.com/ippocratiss/Deep-classifier-for-chaos-and-order
-
-  Paper: https://arxiv.org/abs/2402.12359
-
-- **Probabilistic deep learning for neutron star inverse modelling**
-
-  Probabilistic deep learning pipeline for inferring the equation of state of dense matter in neutron stars, with uncertainty quantification. End-to-end: data generation, training, and evaluation.
-
-  https://github.com/ippocratiss/Deep-learning-inference-of-the-neutron-star-equation-of-state
-  
-  Zenodo link: https://zenodo.org/records/11216586
-
-  Paper: https://arxiv.org/abs/2405.17908
-
+- **GraviBERT_Flow — Foundation-model capabilitites for noisy time series**
+ 
+  Self-supervised pre-trained transformer backbone for noisy gravitational-wave time series. One encoder, many downstream heads: Bayesian parameter inference via normalising flows, anomaly detection, signal denoising, and cross-domain transfer without retraining.
+ 
+  [Code](https://github.com/GraviBERT/GraviBERT_Flow) · [Hugging Face](https://huggingface.co/GraviBERTFlow/GraviBERTFlow)
+ 
+- **GraviBERT — Pre-trained transformer for noisy time series**
+ 
+  First BERT-style pre-trained model for noisy gravitational-wave time series. 15× faster convergence, 40% lower error. Zero-shot and fine-tuning transfer across domains and data configurations.
+ 
+  [Code](https://github.com/GraviBERT/GraviBERT) · [Paper](https://arxiv.org/abs/2512.21390)
+ 
+- **Conditional diffusion-based time-series denoiser**
+ 
+  Conditional diffusion model (UNet + DDIM scheduler) for denoising noisy time series with per-sample uncertainty. Robust to non-Gaussian artefacts, transferable across noise distributions without retraining. Pretrained checkpoint included.
+ 
+  [Code](https://github.com/ippocratiss/Deep-diffusion-time-series-reconstruction) · [Zenodo](https://zenodo.org/records/24898624)
+ 
+- **GPU-accelerated Bayesian inference pipeline**
+ 
+  CUDA-accelerated open-source pipeline for large-scale Bayesian parameter estimation and forecasting. 70% runtime reduction. 2,500+ downloads.
+ 
+  [Code](https://github.com/ippocratiss/EMRI_MC) · [Paper](https://arxiv.org/abs/2311.17174) · [Zenodo](https://zenodo.org/records/14039556)
+ 
+- **Anomaly detection in complex dynamical systems**
+ 
+  Deep CNN classifier for detecting anomaly patterns in 2D data. 95% precision.
+ 
+  [Code](https://github.com/ippocratiss/Deep-classifier-for-chaos-and-order) · [Paper](https://arxiv.org/abs/2402.12359)
+ 
+- **Probabilistic deep learning for inverse problems**
+ 
+  Inferring hidden parameters from observational data with calibrated Bayesian uncertainty quantification. End-to-end pipeline: data generation, training, evaluation.
+ 
+  [Code](https://github.com/ippocratiss/Deep-learning-inference-of-the-neutron-star-equation-of-state) · [Paper](https://arxiv.org/abs/2405.17908) · [Zenodo](https://zenodo.org/records/11216586)
+ 
 - **Weather forecasting with GNNs and RNNs**
-
-  1) Graph Neural Network using UK weather stations as nodes. >95% accuracy on temperature forecasting.
-     https://github.com/ippocratiss/Weather_GNN
-
-  2) Minimal RNN variant for weather prediction.
-     https://github.com/ippocratiss/minRNNs-for-weather-prediction
-
+ 
+  1. Graph Neural Network on weather station networks. >95% accuracy on temperature forecasting. [Code](https://github.com/ippocratiss/Weather_GNN)
+  2. Minimal RNN variant for weather prediction. [Code](https://github.com/ippocratiss/minRNNs-for-weather-prediction)
+ 
 - **GAN for complex dynamical systems**
-
-  Generative model that learns and reconstructs the phase space of chaotic dynamical systems using Generative Adversarial Networks (GANs).
-
-  https://github.com/ippocratiss/Generative-adversarial-network-for-complex-systems
-
+ 
+  Generative model that learns and reconstructs phase spaces of complex dynamical systems.
+ 
+  [Code](https://github.com/ippocratiss/Generative-adversarial-network-for-complex-systems)
+ 
+---
+ 
+### LLM / RAG agents
+ 
 - **RAG/LLM knowledge assistant**
-
-  Agentic retrieval-augmented assistant that searches, retrieves and summarises technical documents using LLMs, vector search and tool-use. 
-
-  https://github.com/ippocratiss/A-simple-chatbot-based-on-LLM-and-RAG-architecture-
+ 
+  Retrieval-augmented assistant for automated document search and summarisation using LLMs, vector search, and tool-use. Deployed internally to 20+ users.
+ 
+  [Code](https://github.com/ippocratiss/A-simple-chatbot-based-on-LLM-and-RAG-architecture-)
+ 
+- **arXiv research agent**
+ 
+  Tool-calling agent that searches and summarises arXiv papers on demand (Llama 3.3 70B).
+ 
+  [Code](https://github.com/ippocratiss/arxiv_agent)
+ 
 ---
 
+ 
+### AI governance & system auditing
+ 
+- **AI Act Model Evaluation** — Reusable validation frameworks for auditing AI systems for compliance, fairness, and reliability. Includes:
+  - LLM CV-screener audit: matched-twin fairness testing across gender, age, and nationality. Found a 4.9σ age bias that standard metrics missed.
+  - LLM agent validation for financial-crime alert triage: accuracy, forbidden actions, stability, and prompt injection testing.
+  - RAG system validation: prompt injection attacks succeeded in 31% of runs.
+  - Risk register and human-oversight checklist generator.
+ 
+  [Code & Reports](https://github.com/ippocratiss/AI-Act-Model-Evaluation)
+ 
+---
 ### Tools
-
-Python, PyTorch, TensorFlow · CUDA, HPC, Fortran · Bayesian and probabilistic inference · Inverse modelling · Deep learning for time series and images: transformers, RNNs, GNNs, GANs, Diffusion models 
+ 
+Python, PyTorch, TensorFlow · CUDA, HPC · Hugging Face, LangChain · Bayesian & probabilistic inference · Deep learning for time series and images: transformers, RNNs, GNNs, GANs, diffusion models · Git, CI/CD, reproducible pipelines
+ 
