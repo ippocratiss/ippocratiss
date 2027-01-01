@@ -6,13 +6,13 @@ Physics PhD, modelling, machine learning, AI for science, and high-performance c
 
 ### Example projects
  
-- **GraviBERT_Flow — Foundation-model capabilitites for noisy time series**
+- **GraviBERT_Flow — Foundation-model capabilitites for noisy gravitational-wave time series**
  
   Self-supervised pre-trained transformer backbone for noisy gravitational-wave time series. One encoder, many downstream heads: Bayesian parameter inference via normalising flows, anomaly detection, signal denoising, and cross-domain transfer without retraining.
  
   [Code](https://github.com/GraviBERT/GraviBERT_Flow) · [Hugging Face](https://huggingface.co/GraviBERTFlow/GraviBERTFlow)
  
-- **GraviBERT — Pre-trained transformer for noisy time series**
+- **GraviBERT — Pre-trained transformer for noisy gravitational-wave time series**
  
   First BERT-style pre-trained model for noisy gravitational-wave time series. 15× faster convergence, 40% lower error. Zero-shot and fine-tuning transfer across domains and data configurations.
  
