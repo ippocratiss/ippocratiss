@@ -5,8 +5,6 @@ Physics PhD, modelling, machine learning, data science, AI for science, and high
 ---
 
 ### Example projects
-
-### Machine learning: foundation models, time series, uncertainty
  
 - **GraviBERT_Flow — Foundation-model capabilitites for noisy time series**
  
