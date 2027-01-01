@@ -72,19 +72,6 @@ Physics PhD, modelling, machine learning, data science, AI for science, and high
   [Code](https://github.com/ippocratiss/arxiv_agent)
  
 ---
-
- 
-### AI governance & system auditing
- 
-- **AI Act Model Evaluation** — Reusable validation frameworks for auditing AI systems for compliance, fairness, and reliability. Includes:
-  - LLM CV-screener audit: matched-twin fairness testing across gender, age, and nationality. Found a 4.9σ age bias that standard metrics missed.
-  - LLM agent validation for financial-crime alert triage: accuracy, forbidden actions, stability, and prompt injection testing.
-  - RAG system validation: prompt injection attacks succeeded in 31% of runs.
-  - Risk register and human-oversight checklist generator.
- 
-  [Code & Reports](https://github.com/ippocratiss/AI-Act-Model-Evaluation)
- 
----
 ### Tools
  
 Python, PyTorch, TensorFlow · CUDA, HPC · Hugging Face, LangChain · Bayesian & probabilistic inference · Deep learning for time series and images: transformers, RNNs, GNNs, GANs, diffusion models · Git, CI/CD, reproducible pipelines
