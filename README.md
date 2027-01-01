@@ -6,7 +6,7 @@ Physics PhD, modelling, machine learning, AI for science, and high-performance c
 
 ### Example projects
  
-- **GraviBERT_Flow — Foundation-model capabilitites for noisy gravitational-wave time series**
+- **GraviBERT_Flow — Foundation-model capabilities for noisy gravitational-wave time series**
  
   Self-supervised pre-trained transformer backbone for noisy gravitational-wave time series. One encoder, many downstream heads: Bayesian parameter inference via normalising flows, anomaly detection, signal denoising, and cross-domain transfer without retraining.
  
