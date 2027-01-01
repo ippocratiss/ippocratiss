@@ -32,7 +32,7 @@ Physics PhD, modelling, machine learning, AI for science, and high-performance c
  
 - **Anomaly detection in complex dynamical systems**
  
-  Deep CNN classifier for detecting anomaly patterns in 2D data. 95% precision.
+  Deep CNN classifier for detecting anomaly patterns in 2D data with promising generalisation capabilitities. 95% precision.
  
   [Code](https://github.com/ippocratiss/Deep-classifier-for-chaos-and-order) · [Paper](https://arxiv.org/abs/2402.12359)
  
