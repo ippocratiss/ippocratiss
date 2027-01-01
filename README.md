@@ -12,9 +12,9 @@ Physics PhD, modelling, machine learning, AI for science, and high-performance c
  
   [Code](https://github.com/GraviBERT/GraviBERT_Flow) · [Hugging Face](https://huggingface.co/GraviBERTFlow/GraviBERTFlow)
  
-- **GraviBERT — Pre-trained transformer for noisy gravitational-wave time series**
+- **GraviBERT — Pre-trained transformer for noisy gravitational-wave signals**
  
-  First BERT-style pre-trained model for noisy gravitational-wave time series. 15× faster convergence, 40% lower error. Zero-shot and fine-tuning transfer across domains and data configurations.
+  First BERT-style pre-trained model for noisy gravitational-wave time signals. 15× faster convergence, 40% lower error. Zero-shot and fine-tuning transfer across domains and data configurations.
  
   [Code](https://github.com/GraviBERT/GraviBERT) · [Paper](https://arxiv.org/abs/2512.21390)
  
