@@ -1,6 +1,6 @@
 ## Ippocratis Saltas, PhD
 
-Theoretical physics PhD, modelling, machine learning, AI for science, high-performance computing.
+Theoretical physicist, modelling, AI for science, high-performance computing.
 
 ---
 
