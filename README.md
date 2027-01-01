@@ -26,8 +26,9 @@ Physics PhD, modelling, machine learning, AI for science, and high-performance c
  
 - **GPU-accelerated Bayesian inference pipeline**
  
-  CUDA-accelerated open-source pipeline for large-scale Bayesian parameter estimation and forecasting. 70% runtime reduction. 2,500+ downloads.
- 
+  CUDA-accelerated open-source pipeline for large-scale Bayesian parameter estimation and forecasting.
+
+  
   [Code](https://github.com/ippocratiss/EMRI_MC) · [Paper](https://arxiv.org/abs/2311.17174) · [Zenodo](https://zenodo.org/records/14039556)
  
 - **Anomaly detection in complex dynamical systems**
